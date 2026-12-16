@@ -17,9 +17,10 @@
 
 Mechatronics engineer from **Universidad EIA** (Medellín, Colombia 🇨🇴) who builds **embedded devices for industry, from schematic to field test**.
 
-- 🔌 Today I work as an **R&D engineer** writing **C/C++ firmware for ESP32 with FreeRTOS** (ADC, I2C, SPI) for electrical and process monitoring devices that talk **Modbus RS-485, MQTT and Ethernet**.
+- 🔌 I work as a **Mechatronics Engineer in charge of R&D in automation and IoT**, writing **C/C++ firmware for ESP32 with FreeRTOS** (ADC, I2C, SPI) for electrical and process monitoring devices that talk **Modbus RS-485, MQTT and Ethernet**.
 - 🧩 I design the **PCBs in KiCad** and test the devices on the bench and at customer sites.
-- 📄 Co-author of an **IEEE CCAC** paper on dynamic modeling and control of a neonatal incubator.
+- 🔬 Currently building a **programmable protocol emulator for Tiny Tapeout** (Jane Street 2027 ASIC competition) and learning **digital design, computer architecture and formal verification**.
+- 📄 Co-author of an **IEEE CCAC 2025** paper on dynamic modeling and control of a neonatal incubator ([DOI](https://doi.org/10.1109/CCAC64704.2025.11259151)).
 - 🫁 Undergraduate thesis: real-time **neonatal apnea monitor** (Raspberry Pi Pico, EMG sensors, custom PCB).
 
 💼 **Open to freelance and remote embedded / IoT projects.**
@@ -129,8 +130,9 @@ Solar radiation prediction
 
 | Project | Description | Stack |
 |:--|:--|:--|
+| [**BreathGuard RT**](https://github.com/Josedg45/breathguard-rt) | Reference architecture for a low-cost ventilator controller on QNX 8.0, tested in closed loop against a virtual patient. Real-time scheduling and fault isolation, with measured results. | C · QNX |
 | [**ESP32-C3 Minimal Board**](https://github.com/Josedg45/esp32-c3-minimal-board) | Minimal ESP32-C3-MINI-1 board: native USB-C, ESD protection, 3.3 V LDO, reset/boot. 2-layer, ready for PCBWay. Open hardware (CERN-OHL-P). | KiCad |
-| [**Neonatal Incubator Dynamic Model & Control**](https://github.com/Josedg45/Neonatal-Incubator-Dynamic-Model-and-Control) | Thermodynamic model and temperature control (PID and incremental RST) of a neonatal incubator. Presented at IEEE CCAC 2025. | MATLAB |
+| [**Neonatal Incubator Dynamic Model & Control**](https://github.com/Josedg45/Neonatal-Incubator-Dynamic-Model-and-Control) | Thermodynamic model and temperature control (PID and incremental RST) of a neonatal incubator. Published in IEEE Xplore (CCAC 2025). | MATLAB |
 | [**DC Motor PID Control**](https://github.com/Josedg45/DC-Motor-PID-Control-with-Brake-Disturbance) | PID-controlled physical plant with state classification using concrete and fuzzy AI-based classifiers. | MATLAB |
 | [**Solar Radiation Prediction**](https://github.com/Josedg45/tahmo-solar-radiation-prediction) | Solar radiation forecasting from weather-station data. | Python · Jupyter |
 
@@ -138,7 +140,8 @@ Solar radiation prediction
 
 ## 🏆 Highlights
 
-- 📄 **IEEE CCAC 2025** · *Low-Order Dynamic Modeling and Control of a Neonatal Incubator* (co-author)
+- 📄 **IEEE CCAC 2025** · *Low-Order Dynamic Modeling and Control of a Neonatal Incubator* (co-author) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11259151)
+- 🫁 **QNX Everywhere hackathon** · BreathGuard RT, real-time ventilator controller on QNX 8.0
 - 🫁 **Thesis** · real-time neonatal apnea monitoring system with custom PCB
 - 🏭 **Industry** · ESP32 / FreeRTOS monitoring devices deployed at customer sites
 
